@@ -1,7 +1,7 @@
 {
   "status": "ONLINE",
   "notice": "Server is online. Ready to launch.",
-  "min_version": 1,
+  "min_version": 2,
   "apk_url": "https://github.com/probolteopp/Online-GG-SERVER/releases/download/V1.0/Online_GG_Signed.apk",
   "update_message": "New APK update available! Please update to continue.",
   "show_announcement": false,
