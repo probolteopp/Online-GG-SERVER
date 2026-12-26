@@ -2,9 +2,35 @@
   "status": "ONLINE",
   "notice": "Server is online. Ready to launch.",
   "min_version": 1,
-  "apk_url": "https://github.com/probolteopp/Online-GG-SERVER/releases/latest/download/Online_GG_Signed.apk",
+  "apk_url": "https://github.com/probolteopp/Online-GG-SERVER/releases/download/V1.0/Online_GG_Signed.apk",
   "update_message": "New APK update available! Please update to continue.",
   "show_announcement": false,
-  "announcement_title": "SCRIPT UPDATED (v1.5)",
-  "announcement_message": "New bypass pushed! Safe for main accounts."
+  "announcement_title": "SCRIPT UPDATED",
+  "announcement_message": "New bypass pushed! Safe for main accounts.",
+  "servers": [
+    {
+      "id": 1,
+      "name": "Server 1",
+      "desc": "Main • Stable Bypass",
+      "status": "SAFE",
+      "recommended": true,
+      "script": "main.lua"
+    },
+    {
+      "id": 2,
+      "name": "Server 2",
+      "desc": "VIP • Fast Mode",
+      "status": "RISKY",
+      "recommended": false,
+      "script": "server2.lua"
+    },
+    {
+      "id": 3,
+      "name": "Server 3",
+      "desc": "Backup • Maintenance",
+      "status": "OFFLINE",
+      "recommended": false,
+      "script": "server3.lua"
+    }
+  ]
 }
