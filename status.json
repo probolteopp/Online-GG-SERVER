@@ -4,7 +4,7 @@
   "min_version": 1,
   "apk_url": "https://github.com/probolteopp/Online-GG-SERVER/releases/latest/download/Online_GG_Signed.apk",
   "update_message": "New APK update available! Please update to continue.",
-  "show_announcement": false,
+  "show_announcement": true,
   "announcement_title": "SCRIPT UPDATED (v1.5)",
   "announcement_message": "New bypass pushed! Safe for main accounts."
 }
