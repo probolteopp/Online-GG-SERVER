@@ -9,6 +9,7 @@
   "show_announcement": false,
   "announcement_title": "SCRIPT UPDATED",
   "announcement_message": "New bypass pushed! Safe for main accounts.",
+  "terminal_note": "Select game & tap [>] Execute to launch VIP script",
   "servers": [
     {
       "id": 1,
