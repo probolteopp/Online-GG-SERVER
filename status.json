@@ -24,7 +24,7 @@
       "name": "Server 2",
       "desc": "VIP • SCRIPT",
       "status": "SAFE",
-      "recommended": false,
+      "recommended": true,
       "script": "server2.lua"
     },
     {
