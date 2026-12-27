@@ -30,7 +30,7 @@
     {
       "id": 3,
       "name": "Server 3",
-      "desc": "Coming • Maintenance",
+      "desc": "Coming Soon • Maintenance",
       "status": "OFFLINE",
       "recommended": false,
       "script": "server3.lua"
