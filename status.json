@@ -33,7 +33,7 @@
       "id": 3,
       "name": "Server 3",
       "desc": "Coming Soon • Maintenance",
-      "status": "RISKY",
+      "status": "OFFLINE",
       "recommended": false,
       "script": "server3.lua"
     }
