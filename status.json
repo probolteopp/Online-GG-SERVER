@@ -1,6 +1,6 @@
 {
-  "status": "ONLINE",
-  "notice": "Server is online. Ready to launch.",
+  "status": "OFFLINE",
+  "notice": "Due to No Feedbacs the Server Has Been Off, Please Provide Feedback to Get Back Server On Thankyou.",
   "min_version": 1,
   "current_version": "V1.0",
   "latest_version": "V1.0",
